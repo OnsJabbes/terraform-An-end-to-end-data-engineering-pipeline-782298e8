@@ -1,0 +1,7 @@
+aws_region                = "us-east-1"
+scripts_bucket_base_name   = "scripts-bucket"
+output_bucket_base_name    = "output-bucket"
+rds_instance_class         = "db.t3.micro"
+rds_db_name                = "analyticsdb"
+rds_username               = "postgresadmin"
+rds_password               = "X7m4q9v2p8s1n6k3"
